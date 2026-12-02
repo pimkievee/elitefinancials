@@ -300,3 +300,25 @@
  .elite-premium-home .ep-marquee-track{animation:none}
  .ep-js-reveals .ep-reveal,.ep-js-reveals .ep-reveal.ep-reveal-left,.ep-js-reveals .ep-reveal.ep-reveal-right{opacity:1;transform:none;transition:none}
 }
+
+/* Editorial CTA strip: intentional space below leadership portrait, before ticker. */
+.elite-premium-home .ep-hero-cta-strip{background:#f9f7f0;border-top:1px solid #ded4b4;border-bottom:1px solid #e8e3d5;padding:23px 0}
+.elite-premium-home .ep-hero-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.elite-premium-home .ep-hero-cta-prompt{display:flex;align-items:center;gap:15px;min-width:0}
+.elite-premium-home .ep-cta-dash{height:44px;width:3px;background:#c09c4e;display:block;flex:none}
+.elite-premium-home .ep-cta-caption{display:block;font-weight:800;letter-spacing:.14em;font-size:9px;color:#9b7b3d;margin:0 0 5px}
+.elite-premium-home .ep-hero-cta-prompt strong{font-family:"Playfair Display",Georgia,serif;font-size:clamp(17px,1.55vw,23px);font-weight:600;color:#182448;line-height:1.25;display:block}
+.elite-premium-home .ep-hero-cta-links{display:flex;align-items:center;gap:21px;flex:none}
+.elite-premium-home .ep-hero-cta-links .ep-button{min-height:43px;padding:12px 16px}
+.elite-premium-home .ep-cta-textlink{font-size:12px;font-weight:800;color:#1a2861;display:inline-flex;gap:11px;align-items:center;border-bottom:1px solid #ae904d;padding-bottom:5px;white-space:nowrap}
+.elite-premium-home .ep-cta-textlink:hover{color:#97742e}
+@media(max-width:900px){
+.elite-premium-home .ep-hero-cta-inner{align-items:flex-start;flex-direction:column;gap:16px}
+}
+@media(max-width:580px){
+.elite-premium-home .ep-hero-cta-strip{padding:21px 0 22px}
+.elite-premium-home .ep-hero-cta-prompt strong{font-size:19px}
+.elite-premium-home .ep-hero-cta-links{width:100%;gap:16px;flex-wrap:wrap}
+.elite-premium-home .ep-hero-cta-links .ep-button{padding:11px 13px;font-size:11px;min-height:40px}
+.elite-premium-home .ep-cta-textlink{font-size:11px}
+}
