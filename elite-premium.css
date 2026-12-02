@@ -345,3 +345,29 @@
     object-position:center center!important;
   }
 }
+
+/* Desktop and laptop: full leadership portrait at its original aspect ratio.
+   Override old 405-455px portrait box and absolute cover crop. */
+@media(min-width:801px){
+  .elite-premium-home .ep-hero-v2 .ep-hero-layout{
+    align-items:center;
+  }
+  .elite-premium-home .ep-hero-v2 .ep-hero-photo{
+    align-self:center!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    overflow:hidden;
+  }
+  .elite-premium-home .ep-hero-v2 .ep-hero-photo img{
+    display:block;
+    position:relative!important;
+    inset:auto!important;
+    width:100%!important;
+    height:auto!important;
+    max-height:none!important;
+    aspect-ratio:auto!important;
+    object-fit:contain!important;
+    object-position:center center!important;
+  }
+}
