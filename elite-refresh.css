@@ -1,5 +1,5 @@
 
-/* Elit Global Partners — editorial services refresh. Keeps original navy/gold palette and images. */
+/* Elit Global Partners : editorial services refresh. Keeps original navy/gold palette and images. */
 .elite-refresh{--egp-navy:#1a237e;--egp-deep:#0d154f;--egp-gold:#d4af37;--egp-ink:#243044;--egp-muted:#657083;--egp-light:#f8f9fc;color:var(--egp-ink);background:#fff}
 .elite-refresh .site-header{background:#fff;border-bottom:1px solid #e7eaf0;box-shadow:0 7px 22px rgba(11,20,53,.06);backdrop-filter:none}
 .elite-refresh .nav{width:min(1160px,calc(100% - 42px));padding:10px 0;gap:18px;min-height:76px}
@@ -112,7 +112,7 @@
 
 .elite-service-icon{display:inline-flex;width:48px;height:48px;align-items:center;justify-content:center;border-radius:7px;background:#fff9e7;color:#a17a21;margin-bottom:17px}.elite-service-icon svg{width:25px;height:25px}.elite-service-tile .elite-service-count{margin-bottom:12px}.elite-feature-card .elite-feature-number{margin-bottom:12px}
 
-/* Automatic chat-style contact greeting — slide in from the right on arrival. */
+/* Automatic chat-style contact greeting : slide in from the right on arrival. */
 .elite-contact-nudge{
  position:absolute;right:0;bottom:75px;
  width:min(290px,calc(100vw - 34px));min-height:72px;

@@ -207,7 +207,7 @@
 @media(max-width:580px){.elite-premium-home .ep-insight-grid{grid-template-columns:1fr;gap:32px}.elite-premium-home .ep-insight-visual{height:150px}}
 
 
-/* PREMIUM V2 — concise editorial rhythm, blue/gold ribbon, human-scale type.
+/* PREMIUM V2 : concise editorial rhythm, blue/gold ribbon, human-scale type.
    Mobile: meaningful content plus portrait are visible quickly, not a full-screen essay. */
 .elite-premium-home .ep-hero-v2{background:#101d3f;padding:58px 0 61px;overflow:hidden}
 .elite-premium-home .ep-hero-v2:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(19,41,86,.35),transparent 52%);pointer-events:none}

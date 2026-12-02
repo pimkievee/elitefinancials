@@ -1,4 +1,4 @@
-/* Elit Global Partners — client-side financial estimates, no external dependencies. */
+/* Elit Global Partners: client-side financial estimates, no external dependencies. */
 (() => {
   "use strict";
   const track = document.getElementById("fc-track");
@@ -14,8 +14,8 @@
 
   const money = (value) => Number.isFinite(value) ? new Intl.NumberFormat("en-CA", {
     style: "currency", currency: "CAD", maximumFractionDigits: 0
-  }).format(value) : "—";
-  const count = (n) => Number.isFinite(n) ? Math.round(n).toLocaleString("en-CA") : "—";
+  }).format(value) : "N/A";
+  const count = (n) => Number.isFinite(n) ? Math.round(n).toLocaleString("en-CA") : "N/A";
   const field = (id) => Number(document.getElementById(id).value);
 
   const updateSlideSelection = (index) => {
@@ -60,7 +60,7 @@
     const details = document.getElementById(id + "-details");
     const caption = document.getElementById(id + "-caption");
     if (e) { e.textContent = message || ""; e.hidden = !message; }
-    if (message) { primary.textContent = "—"; details.replaceChildren(); caption.textContent = "Adjust the inputs to view your estimate."; }
+    if (message) { primary.textContent = "N/A"; details.replaceChildren(); caption.textContent = "Adjust the inputs to view your estimate."; }
   };
   const show = (id, main, caption, lines) => {
     setError(id, "");
@@ -179,8 +179,8 @@
       ["Monthly payment (including extra)", money(payment)],
       ["Estimated total interest", money(result.interest)],
       ["Estimated total repayment", money(balance + result.interest)],
-      ["Time saved with extra", base ? count(Math.max(0, base.months - result.months)) + " months" : "—"],
-      ["Interest saved with extra", base ? money(Math.max(0, base.interest - result.interest)) : "—"]
+      ["Time saved with extra", base ? count(Math.max(0, base.months - result.months)) + " months" : "N/A"],
+      ["Interest saved with extra", base ? money(Math.max(0, base.interest - result.interest)) : "N/A"]
     ]);
   };
   const life = () => {

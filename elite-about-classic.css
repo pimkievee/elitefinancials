@@ -1,5 +1,5 @@
 
-/* ELITE GLOBAL PARTNERS — CLASSIC ABOUT US
+/* ELITE GLOBAL PARTNERS : CLASSIC ABOUT US
    Editorial photographic hero, overlapping content panels, refined sections.
    This deliberately retains Elite's navy and gold rather than copying the reference palette. */
 body.elite-classic-about{background:#fff;color:#26324d}
@@ -182,7 +182,7 @@ body.elite-classic-about{background:#fff;color:#26324d}
   .elite-classic-about .elite-classic-metric span{font-size:14px;text-align:right}
 }
 
-/* Diverse illustrative professional portrait gallery — team photos remain unchanged */
+/* Diverse illustrative professional portrait gallery : team photos remain unchanged */
 .elite-classic-professional-gallery{padding:82px 0 86px;background:#fff}
 .elite-classic-gallery-heading{max-width:690px;margin:0 auto 31px;text-align:center}
 .elite-classic-gallery-heading h2{font-family:"Inter",Arial,sans-serif;font-size:clamp(29px,3vw,41px);font-weight:800;letter-spacing:-.03em;line-height:1.2;color:#131b3d;margin:0 0 14px}

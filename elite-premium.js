@@ -1,4 +1,4 @@
-/* Elit Global Partners homepage — progressive enhancement only. */
+/* Elit Global Partners homepage: progressive enhancement only. */
 (() => {
   "use strict";
   const root = document.querySelector(".elite-premium-home");
