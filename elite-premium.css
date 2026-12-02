@@ -322,3 +322,26 @@
 .elite-premium-home .ep-hero-cta-links .ep-button{padding:11px 13px;font-size:11px;min-height:40px}
 .elite-premium-home .ep-cta-textlink{font-size:11px}
 }
+
+/* Mobile portrait: display the full original photograph, never crop heads.
+   Natural image ratio removes the fixed-height object-fit:cover crop. */
+@media(max-width:800px){
+  .elite-premium-home .ep-hero-v2 .ep-hero-photo{
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    overflow:hidden;
+    align-self:start;
+  }
+  .elite-premium-home .ep-hero-v2 .ep-hero-photo img{
+    display:block;
+    position:relative!important;
+    inset:auto!important;
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:auto!important;
+    max-height:none!important;
+    object-fit:contain!important;
+    object-position:center center!important;
+  }
+}
